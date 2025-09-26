@@ -3,18 +3,19 @@ import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.tsx'
 import "animate.css"
-import { ToastContainer, Zoom } from 'react-toastify'
+import { ToastContainer } from 'react-toastify'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <App />
     <ToastContainer
-      position='top-center'
-      pauseOnHover={false}
-      closeOnClick
-      autoClose={3000} 
+      position="bottom-right"
+      autoClose={3000}
       hideProgressBar
-    transition={Zoom}
-      />
+      newestOnTop={false}
+      closeOnClick
+      rtl={false}
+      draggable
+      pauseOnHover={false} />
   </StrictMode>,
 )
